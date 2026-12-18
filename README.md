@@ -9,6 +9,7 @@
 | 技能 | 用途 | 使用说明 | 执行规则 |
 |---|---|---|---|
 | 中文学术防御性写作修复 | 压缩遮住中心判断的限定语、句壳和重复免责声明，保留证据强度与必要边界 | [README](skills/chinese-academic-clarity/README.md) | [SKILL.md](skills/chinese-academic-clarity/SKILL.md) |
+| 英文学术论文精简清晰化改写 | 按顺向五步结构、概念优先、术语去歧义、英式英语和一表一责改写与审查英文论文 | [README](skills/english-paper-clarity/README.md) | [SKILL.md](skills/english-paper-clarity/SKILL.md) |
 
 ## 仓库结构
 
@@ -17,7 +18,12 @@ SKILL_RYAN/
 ├── README.md
 ├── AGENTS.md
 └── skills/
-    └── chinese-academic-clarity/
+    ├── chinese-academic-clarity/
+    │   ├── README.md
+    │   ├── SKILL.md
+    │   └── agents/
+    │       └── openai.yaml
+    └── english-paper-clarity/
         ├── README.md
         ├── SKILL.md
         └── agents/

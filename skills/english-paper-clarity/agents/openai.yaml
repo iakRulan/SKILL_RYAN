@@ -1,0 +1,4 @@
+interface:
+  display_name: "英文学术论文精简清晰化改写"
+  short_description: "按顺向流程、概念优先、术语去歧义和英式规范改写与审查英文学术论文"
+  default_prompt: "使用 $english-paper-clarity 按顺向过程流、去经验魔数、极简事实陈述和英式英语规范整理当前英文论文段落。"
