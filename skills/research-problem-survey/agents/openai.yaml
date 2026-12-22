@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研问题调研与选题核验"
+  short_description: "分领域查文献，核对引文和数字，排除站不住的题目，找出真实且值得做的研究问题"
+  default_prompt: "使用 $research-problem-survey 调研当前方向，找出有真实数据支持、简单办法解决不了的问题，最后只推荐一个题目。"
