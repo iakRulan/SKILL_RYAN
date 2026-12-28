@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE 论文深度修改与改图规范"
+  short_description: "按完整模型叙事、零孤立数字、纯模块级消融、批量改图与双模型独立审稿闭环精修 IEEE 论文"
+  default_prompt: "使用 $ieee-paper-revision 审查并修订当前 IEEE 论文的实验组织、正文表述与配图，遵守零孤立数字、纯模块级消融、正文定稿后批量改图与独立审稿把关规范。"
